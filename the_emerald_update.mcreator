@@ -1,0 +1,306 @@
+{
+  "mod_elements": [
+    {
+      "name": "EmeraldArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_emerald_update/items/emerald_armor_boots.json",
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_armor_boots.json",
+          "src/main/resources/assets/the_emerald_update/items/emerald_armor_chestplate.json",
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_armor_chestplate.json",
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_armor_leggings.json",
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_armor_helmet.json",
+          "src/main/java/com/snurftech/theemeraldupdate/item/EmeraldArmorItem.java",
+          "src/main/resources/assets/the_emerald_update/items/emerald_armor_helmet.json",
+          "src/main/resources/assets/the_emerald_update/items/emerald_armor_leggings.json",
+          "src/main/java/com/snurftech/theemeraldupdate/client/renderer/item/EmeraldArmorArmor.java",
+          "src/main/resources/assets/the_emerald_update/equipment/emerald_armor.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_sword.json",
+          "src/main/resources/assets/the_emerald_update/items/emerald_sword.json",
+          "src/main/java/com/snurftech/theemeraldupdate/item/EmeraldSwordItem.java"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_pickaxe.json",
+          "src/main/java/com/snurftech/theemeraldupdate/item/EmeraldPickaxeItem.java",
+          "src/main/resources/assets/the_emerald_update/items/emerald_pickaxe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_emerald_update/items/emerald_axe.json",
+          "src/main/java/com/snurftech/theemeraldupdate/item/EmeraldAxeItem.java",
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_axe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_emerald_update/items/emerald_hoe.json",
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_hoe.json",
+          "src/main/java/com/snurftech/theemeraldupdate/item/EmeraldHoeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/com/snurftech/theemeraldupdate/item/EmeraldShovelItem.java",
+          "src/main/resources/assets/the_emerald_update/items/emerald_shovel.json",
+          "src/main/resources/assets/the_emerald_update/models/item/emerald_shovel.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldHelmetRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_helmet_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/recipe/emerald_helmet_recipe.json",
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_helmet_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/recipe/emerald_chestplate_recipe.json",
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_chestplate_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/recipe/emerald_leggings_recipe.json",
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_leggings_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/recipe/emerald_boots_recipe.json",
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_boots_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/recipe/emerald_sword_recipe.json",
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_sword_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_pickaxe_recipe.json",
+          "src/main/resources/data/the_emerald_update/recipe/emerald_pickaxe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_axe_recipe.json",
+          "src/main/resources/data/the_emerald_update/recipe/emerald_axe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/recipe/emerald_hoe_recipe.json",
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_hoe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_emerald_update/recipe/emerald_shovel_recipe.json",
+          "src/main/resources/data/the_emerald_update/advancement/recipes/emerald_shovel_recipe.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:EmeraldArmor.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~CUSTOM:EmeraldArmor.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~CUSTOM:EmeraldArmor.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:EmeraldArmor.boots"
+    ],
+    "ITEMS:the_emerald_update:emerald_armor_repair_items": [
+      "~Items.EMERALD"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:EmeraldSword"
+    ],
+    "ITEMS:the_emerald_update:emerald_sword_repair_items": [
+      "~Items.EMERALD"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:EmeraldPickaxe"
+    ],
+    "ITEMS:the_emerald_update:emerald_pickaxe_repair_items": [
+      "~Items.EMERALD"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:EmeraldAxe"
+    ],
+    "ITEMS:the_emerald_update:emerald_axe_repair_items": [
+      "~Items.EMERALD"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:EmeraldHoe"
+    ],
+    "ITEMS:the_emerald_update:emerald_hoe_repair_items": [
+      "~Items.EMERALD"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:EmeraldShovel"
+    ],
+    "ITEMS:the_emerald_update:emerald_shovel_repair_items": [
+      "~Items.EMERALD"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.the_emerald_update.emerald_armor_helmet": "Emerald Helmet",
+      "item.the_emerald_update.emerald_armor_leggings": "Emerald Leggings",
+      "item.the_emerald_update.emerald_armor_boots": "Emerald Boots",
+      "item.the_emerald_update.emerald_armor_chestplate": "Emerald Chestplate",
+      "item.the_emerald_update.emerald_sword": "Emerald Sword",
+      "item.the_emerald_update.emerald_pickaxe": "Emerald Pickaxe",
+      "item.the_emerald_update.emerald_axe": "Emerald Axe",
+      "item.the_emerald_update.emerald_hoe": "Emerald Hoe",
+      "item.the_emerald_update.emerald_shovel": "Emerald Shovel"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/com/snurftech/theemeraldupdate/init/TheEmeraldUpdateModItems.java",
+      "src/main/java/com/snurftech/theemeraldupdate/init/TheEmeraldUpdateModTabs.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/com/snurftech/theemeraldupdate/TheEmeraldUpdateMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "the_emerald_update",
+    "modName": "The Emerald Update",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.8",
+    "modElementsPackage": "com.snurftech.theemeraldupdate"
+  },
+  "mcreatorVersion": 202600114619
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "the_emerald_update:item/emerald_leggings_texture"
+  }
+}

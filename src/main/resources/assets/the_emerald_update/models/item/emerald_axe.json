@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "the_emerald_update:item/emerald_axe_texture"
+  }
+}
